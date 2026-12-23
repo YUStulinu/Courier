@@ -359,3 +359,7 @@ The code is MIT ([LICENSE](LICENSE)). What it uses:
 | LibriSpeech | CC BY 4.0 |
 | Qwen2.5-3B-Instruct | Qwen Research License (not for commercial use; any instruction-tuned GGUF model can replace it) |
 | Lua (mlua), cpal, symphonia | MIT / Apache-2.0 / MPL-2.0 |
+
+---
+
+[Commit history](https://github.com/YUStulinu/Courier/commits/main/) · [Contributors](https://github.com/YUStulinu/Courier/graphs/contributors)
